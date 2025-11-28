@@ -6,7 +6,6 @@ slide-number: true
 footer: |
   1^er^ décembre 2025 - Journée du SSPHub
 lang: fr-FR
-slide-tone: true
 format:
   onyxia-revealjs:
     smaller: true
