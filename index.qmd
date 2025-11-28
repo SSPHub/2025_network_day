@@ -1,28 +1,96 @@
 ---
-title: Les ateliers du `SSPHub`
-subtitle: |
-  **[Liste des ressources présentées]{.orange}**
-author:
-  - name: "[Lino Galiana](https://www.linogaliana.fr/)"
-    affiliations:
-        - name: "Insee"
-date: 2025-04-09
+title: Journée du réseau du SSP Hub
+date: 2025-12-01
 date-format: short
 slide-number: true
 footer: |
-  **Ateliers du `SSPHub`**
+  1^er^ décembre 2025 - Journée du SSPHub**
 lang: fr-FR
 slide-tone: true
 format:
   onyxia-revealjs
 from: markdown+emoji
-listing:
-  id: listing-mc-data
-  contents:
-    - "slides-data/*.qmd"
-  sort: "date"
-  type: grid
 ---
 
-::: {#listing-mc-data}
-:::
+
+## Bienvenue
+
+![Café jusque 9h30](dej.png)
+
+## Agenda
+
+
+## Présentation de l'offre LLM du SSP Cloud (Insee)
+
+Lien
+
+## Extraire et analyser les compétences numériques dans les offres d'emploi (DARES, Insee)
+Vendredi
+
+## Atelier de partage sur l'IA pour les data scientists et statisticiens 
+
+- Quel est l'impact de l'intelligence artificielle ? Est-elle efficace ? Pour quels cas d'usage ? Est-ce une technologie destructice d'emploi ou de gain de productivité et de croissance ?  
+
+- Les débuts de réponse à ces questions sont pour le moins contrastés. 
+    - est-ce le bon moment de se poser ces questions, étant donné que la technologie évolue si vite ? 
+    - Une étude américaine sur données de paye montre que l'arrivée de l'IA a ralenti la croissance de l'emploi aux Etats-Unis ()
+    - L'impact serait différencié selon le niveau d'expertise : de très utile pour des sujets où l'on débute à peu de plus value sur les sujets d'expertise poussée. 
+    - Plus précisément pour les développeurs, l'impact serait plus limité (non significatif d'après par exemple ce post de blog), voire négatif en terme de productivité (baisse de 19% de la productivité) ! 
+
+## L'usage de l'IA chez les statisticiens
+
+Le rapport sur l'IA générative produit par l'Inspection générale de l'Insee rappelle que : 
+- 
+- 
+
+
+## Cadre de l'atelier {.smaller}
+
+- Objectif : discuter, entre utilisateurs de l'IA, de son apport dans ce qu'on a vécu dans nos métiers respectifs, que ce soit lié au code ou plus général
+
+- Concernant les cas d'usage : 
+    - pour quels cas d'usage est-ce que j'utilise l'IA ? Par exemple, cela peut être pour résumer des documents, effectuer une recherche, de l'extraction de données (de pdf, de webscraping), retraiter des bouts de code, traduire un script d'un language à un autre, 
+    - Pour quels languages informatiques (yaml, Quarto, R, Python) ? 
+    - Est-ce pour des choses que je maîtrise et que je n'ai pas envie de taper, ou pour des choses nouvelles ? 
+
+- Concernant les outils : 
+    - Les agents proposés par les différentes plateformes sont-elles utiles dans mon travail ? Pour quelles tâches ? 
+    - Quels sont les modèles d'IA utilisés (ChatGPT, Mistral, Claude, Copilot) ? Un arbitrage suivant le type de tâches demandées ? 
+    - Comment utiliser l'IA : par le vibe coding ? Par des échanges de prompt ? 
+
+- Sur la qualité de la production : 
+    - Est-ce que j'expertise ensuite la réponse apportée d'un point de vue technique ? Comment ?  
+    - en tant que manager, est ce que je percois un impact sur le temps de production ou sur le temps de relecture ? Quel impact global de l'IA ? 
+
+- des conseils particuliers à partager ?
+
+- Comment ? 
+    - par petit groupe de 5/6, des échanges de 25 minutes. 
+    - 12h : restitution de 2 minutes par groupe
+
+## Déjeuner 
+12h15 – 14h
+génère une image de pingoins déjeunant sur la banquise. 
+![Reprise à 14h](dej.png)
+
+## Quelles évolutions récentes et à venir sur data.gouv (Dinum) ?
+
+Lien 
+
+## Automatisation des Infos rapides Justice grâce au package R chartegraphique.sser (SSER - SSM Justice)
+
+
+## Présentation du package torchTextClassifiers (Insee) 
+
+
+## Pause, moment de convivialité
+
+génère une image de pingoins prenant un pot au travail, au style de la série "Au service de la France" qui se passe dans l'administration française (plus précisément dans les services de renseignement) dans les années 1950.  
+![reprise à 16h45](pot.png)
+
+## Keynote présentation du portail https://data.ina.fr/
+
+## Pot 
+
+![Reprise demain matin au travail](pot.png)
+
