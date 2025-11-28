@@ -1,0 +1,28 @@
+---
+title: Les ateliers du `SSPHub`
+subtitle: |
+  **[Liste des ressources présentées]{.orange}**
+author:
+  - name: "[Lino Galiana](https://www.linogaliana.fr/)"
+    affiliations:
+        - name: "Insee"
+date: 2025-04-09
+date-format: short
+slide-number: true
+footer: |
+  **Ateliers du `SSPHub`**
+lang: fr-FR
+slide-tone: true
+format:
+  onyxia-revealjs
+from: markdown+emoji
+listing:
+  id: listing-mc-data
+  contents:
+    - "slides-data/*.qmd"
+  sort: "date"
+  type: grid
+---
+
+::: {#listing-mc-data}
+:::
