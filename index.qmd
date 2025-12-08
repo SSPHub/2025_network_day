@@ -119,7 +119,7 @@ from: markdown+emoji
 
 ## [Présentation](https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide) du package torchTextClassifiers (Insee)
 
-iframe src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide" width="100%" height="500px"></iframe>
+<iframe src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide" width="100%" height="500px"></iframe>
 
 
 
