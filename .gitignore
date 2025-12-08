@@ -2,6 +2,9 @@
 *.csv
 index_files/
 *.html
+favicon-32x32.png
+background.svg
+logo.svg
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
